@@ -7,7 +7,7 @@ on:
 
 jobs:
   build_and_push:
-    runs-on: ubuntu-latest  # Sistema operacional para executar o workflow
+    runs-on: ci-lab
 
     steps:
     - uses: actions/checkout@v2  # Checkout do código
